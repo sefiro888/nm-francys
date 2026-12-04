@@ -11,7 +11,7 @@ E = html.escape
 # ------------------------------------------------------------------ datos del negocio
 # Dirección pública de la web (GitHub Pages). Las vistas previas de WhatsApp necesitan URLs absolutas.
 SITE = 'https://sefiro888.github.io/nm-francys/'
-ASSET_V = '10'  # súbelo al cambiar CSS/JS para que los navegadores los recarguen
+ASSET_V = '11'  # súbelo al cambiar CSS/JS para que los navegadores los recarguen
 OG_V = 2  # súbelo al cambiar og.jpg para que WhatsApp no use la imagen vieja en caché
 
 N = {

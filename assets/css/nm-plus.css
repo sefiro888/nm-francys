@@ -235,3 +235,15 @@ section[class*="sec"]{position:relative;overflow-x:clip}
   .m-bar .mb-bk::before,.m-bar .mb i::after{display:none!important}
   .m-bar .mb-map i svg,.m-bar .mb-tel i svg{animation:none}
 }
+
+/* =================== SCROLL FLUIDO: se quitan los efectos que obligan a repintar al desplazarse =================== */
+.blobs i{filter:none!important;animation:none!important;opacity:.5}
+.wm,.ftr .wm-f{mix-blend-mode:normal!important;animation:none!important;will-change:auto}
+.ph-img img,.hero-art figure img{animation:none!important}
+.ph-img.sm{transform:none!important}
+.bigword{animation:none!important}
+.spk{display:none!important}
+.bf{filter:none!important}
+@media (max-width:860px){
+  .wm,.ftr .wm-f,.ph-ring,.ph-img.sm{animation:none!important}
+}
