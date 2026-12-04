@@ -221,3 +221,17 @@ section[class*="sec"]{position:relative;overflow-x:clip}
 .hero-pill,.badge,.chip-float,.ph .crumbs,.ph .facts div{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 .hero-pill{background:rgba(255,255,255,.9)}.badge,.chip-float{background:rgba(255,255,255,.92)}
 .ph .crumbs,.ph .facts div{background:rgba(255,255,255,.85)}
+
+/* =================== BARRA FIJA MÁS DISCRETA: aparece al hacer scroll, más pequeña y sin animaciones =================== */
+@media (max-width:860px){
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .m-bar{transform:translateY(130%)!important;transition:transform .35s var(--ease);left:14px;right:14px;bottom:calc(8px + env(safe-area-inset-bottom));padding:5px 4px;border-radius:18px;backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(30,23,20,.93);box-shadow:0 10px 24px -12px rgba(0,0,0,.55);align-items:center}
+  .m-bar.show{transform:none!important}
+  .m-bar .mb{gap:2px;padding:2px;font-size:.56rem;font-weight:600}
+  .m-bar .mb i{width:30px;height:30px;border-radius:10px;box-shadow:none}
+  .m-bar .mb i svg{width:16px;height:16px}
+  .m-bar .mb-bk{margin-top:0;flex:1.1}
+  .m-bar .mb-bk > svg{width:16px;height:16px;padding:7px;border-radius:10px;animation:none;box-shadow:none}
+  .m-bar .mb-bk::before,.m-bar .mb i::after{display:none!important}
+  .m-bar .mb-map i svg,.m-bar .mb-tel i svg{animation:none}
+}

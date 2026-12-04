@@ -27,7 +27,7 @@
   function onScroll() {
     var y = w.scrollY;
     if (hdr) hdr.classList.toggle('scrolled', y > 10);
-    if (bar) bar.classList.toggle('show', y > 520 && (w.innerHeight + y) < d.body.scrollHeight - 280);
+    if (bar) bar.classList.toggle('show', y > 380 && (w.innerHeight + y) < d.body.scrollHeight - 280);
   }
   w.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 

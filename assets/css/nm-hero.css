@@ -130,7 +130,7 @@
 .opt-bar a:hover{background:rgba(255,255,255,.14)}
 .opt-bar a.on{background:linear-gradient(120deg,#A97B5A,#D9A9A0);color:#fff}
 @media (max-width:900px){
-  .opt-bar{left:50%;bottom:104px;transform:translate(-50%,12px);font-size:.7rem}
+  .opt-bar{left:50%;bottom:84px;transform:translate(-50%,12px);font-size:.7rem}
   .opt-bar.show{transform:translateX(-50%)}
   .opt-bar span{padding:0 6px 0 10px}
   .opt-bar a{padding:0 10px}
