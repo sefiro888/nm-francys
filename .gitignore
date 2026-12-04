@@ -1,0 +1,4 @@
+_rescate/
+.claude/
+__pycache__/
+*.pyc

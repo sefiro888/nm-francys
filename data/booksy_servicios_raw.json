@@ -1,0 +1,595 @@
+[
+ {
+  "name": "Depilación de cejas",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2839297,
+    "label": "",
+    "price": "8,00 €",
+    "dur": 10
+   }
+  ]
+ },
+ {
+  "name": "Laminado de cejas",
+  "desc": "Tratamiento que alinea y fija los vellos para unas cejas más voluminosas y definidas.",
+  "photos": [
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/ac8d177a7ff34d168f41ada756732a6c.jpeg",
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/c29f76b57ab64d1db805f0d4879d3a3f.jpeg",
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/ade9d89356ea4279a84891fb7af8d35a.jpeg",
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/930a1daf890d4f56bd924f3a79aad619.jpeg",
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/32f221a920ec4c68b5760a1037a548f0.jpeg",
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/72004c7bce7c419396e1cf882b1e5b0f.jpeg"
+  ],
+  "variants": [
+   {
+    "id": 2308870,
+    "label": "",
+    "price": "35,00 €",
+    "dur": 60
+   }
+  ]
+ },
+ {
+  "name": "Mantenimiento Laminado",
+  "desc": "Mantenimiento de laminado de cejas ✨\n\nServicio recomendado entre las 4 y 5 semanas después del laminado.\n\nIncluye:\n• Reconstrucción e hidratación de las cejas\n• Depilación y diseño\n• Tinte\n\n⚠️ Este servicio no incluye un nuevo laminado. Después de las 5 semanas, se recomienda realizar nuevamente el procedimiento completo de laminado para mantener el resultado.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2736213,
+    "label": "",
+    "price": "20,00 €",
+    "dur": 60
+   }
+  ]
+ },
+ {
+  "name": "Mirada Perfecta",
+  "desc": "Realza tu mirada\n\n  \nPrecio por separado: 75€ \n\n¡Aprovecha esta oportunidad y disfruta del combo!",
+  "photos": [
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/7ed4ffcc8abd4395be1b30872a002c41.jpeg"
+  ],
+  "variants": [
+   {
+    "id": 2685411,
+    "label": "",
+    "price": "50,00 €",
+    "dur": 120
+   }
+  ]
+ },
+ {
+  "name": "Lifting de pestañas + tratamiento + tinte",
+  "desc": "Tratamiento que eleva y curva las pestañas naturales, aportando un efecto más abierto y elegante.",
+  "photos": [
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/ecfea55d5472400e82484e6165c5ac4d.jpeg",
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/2988933bdb4846148805a4bcf882ae0a.jpeg",
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/33615e6bfc6e4ddfb4b4d13f00c634c8.jpeg",
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/c12b24814f124e82806e7664bab573f1.jpeg",
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/b3bf36e6701340fb89cfdf78779ea2ad.jpeg",
+   "https://d375139ucebi94.cloudfront.net/region2/es/164796/service_photos/d569016ed69b472aac70e92b8857f560.jpeg"
+  ],
+  "variants": [
+   {
+    "id": 2308871,
+    "label": "",
+    "price": "40,00 €",
+    "dur": 60
+   }
+  ]
+ },
+ {
+  "name": "Retoque Lifting · Tinte + Tratamiento",
+  "desc": "RETOQUE DE LIFTING DE PESTAÑAS\n\nServicio de mantenimiento para clientas que ya tienen un lifting realizado recientemente.\n\n✨ Incluye:\n• Repaso del tinte para recuperar la intensidad del color.\n• Tratamiento de reconstrucción e hidratación para nutrir y cuidar la pestaña natural.\n\n⚠️ IMPORTANTE: Este servicio NO incluye repetir ni modificar el lifting. No se vuelve a aplicar el proceso de lifting sobre la pestaña.\n\n📅 Se recomienda realizar dentro de las 6 semanas posteriores al lifting.\n\nDespués de las 6 semanas, se recomienda realizar un nuevo lifting completo, ya que las pestañas han pasado por su ciclo natural de crecimiento y el resultado del tratamiento anterior comienza a desaparecer.\n\nSi han pasado más de 6 semanas desde tu último lifting, reserva directamente el servicio de Lifting + tinte.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2735199,
+    "label": "",
+    "price": "15,00 €",
+    "dur": 30
+   }
+  ]
+ },
+ {
+  "name": "Retirada de Pestañas",
+  "desc": "Retirada segura sin dañar las pestañas naturales.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2418486,
+    "label": "",
+    "price": "10,00 €",
+    "dur": 30
+   }
+  ]
+ },
+ {
+  "name": "Clásicas 1:1",
+  "desc": "Pelo a pelo mirada natural",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2685404,
+    "label": "",
+    "price": "40,00 €",
+    "dur": 120
+   }
+  ]
+ },
+ {
+  "name": "Volumen Brasileño",
+  "desc": "Mirada ligera y encantadora",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2685397,
+    "label": "",
+    "price": "55,00 €",
+    "dur": 120
+   }
+  ]
+ },
+ {
+  "name": "Volumen Egipcio",
+  "desc": "Efecto más definido y sofisticado",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2685398,
+    "label": "",
+    "price": "65,00 €",
+    "dur": 120
+   }
+  ]
+ },
+ {
+  "name": "Volumen Ruso (5D,6D…)",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2685399,
+    "label": "",
+    "price": "65,00 €",
+    "dur": 120
+   }
+  ]
+ },
+ {
+  "name": "Efecto Fox Eyes",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2809621,
+    "label": "",
+    "price": "70,00 €",
+    "dur": 120
+   }
+  ]
+ },
+ {
+  "name": "Efecto mojado / Kim K",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2809630,
+    "label": "",
+    "price": "70,00 €",
+    "dur": 120
+   }
+  ]
+ },
+ {
+  "name": "Relleno de pestañas",
+  "desc": "Relleno de pestañas\n\nServicio de mantenimiento para clientes que conservan al menos un 40% de las extensiones. La necesidad de realizar un relleno se valorará en el estudio antes del servicio, según el estado de las pestañas. \n\nSi no se cumplen las condiciones para un relleno y es necesario realizar una nueva puesta, se cobrará el precio correspondiente a la nueva aplicación.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2691496,
+    "label": "",
+    "price": "30,00 €",
+    "dur": 120
+   }
+  ]
+ },
+ {
+  "name": "Limpieza Facial Básica",
+  "desc": "Tratamiento ideal para mantenimiento de la piel y frescura natural.\n\nIncluye:\n\n* Higienización de la piel\n* Exfoliación suave\n* Vaporización facial\n* Extracción ligera de impurezas (si es necesario)\n* Máscara calmante o hidratante\n* Crema final hidratante\n\n✨ Resultado: piel limpia, fresca y equilibrada.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2308899,
+    "label": "",
+    "price": "25,00 €",
+    "dur": 60
+   }
+  ]
+ },
+ {
+  "name": "Limpieza Facial Profunda",
+  "desc": "Tratamiento completo para una limpieza intensiva y renovación de la piel.\n\nIncluye:\n\n* Higienización profunda de la piel\n* Exfoliación profesional\n* Vaporización con apertura de poros\n* Extracción completa de puntos negros y comedones\n* Alta frecuencia (acción antibacteriana y cicatrizante)\n* Máscara facial personalizada (según tipo de piel)\n* Crema final tratante\n\n✨ Resultado: piel renovada, poros limpios y aspecto más luminoso y saludable.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2568406,
+    "label": "",
+    "price": "40,00 €",
+    "dur": 90
+   }
+  ]
+ },
+ {
+  "name": "Labio superior",
+  "desc": "Eliminación del vello del labio superior mediante cera.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2308901,
+    "label": "",
+    "price": "5,00 €",
+    "dur": 5
+   }
+  ]
+ },
+ {
+  "name": "Rostro completo",
+  "desc": "Incluye labio superior, mentón, mejillas y zonas necesarias según cada cliente.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2308906,
+    "label": "",
+    "price": "10,00 €",
+    "dur": 30
+   }
+  ]
+ },
+ {
+  "name": "Axilas",
+  "desc": "Depilación completa de ambas axilas.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2308909,
+    "label": "",
+    "price": "12,00 €",
+    "dur": 20
+   }
+  ]
+ },
+ {
+  "name": "Brazos completos",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2692064,
+    "label": "",
+    "price": "15,00 €",
+    "dur": 30
+   }
+  ]
+ },
+ {
+  "name": "Medias Piernas",
+  "desc": "Depilación de medias piernas con acabado suave y duradero.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2308908,
+    "label": "",
+    "price": "15,00 €",
+    "dur": 60
+   }
+  ]
+ },
+ {
+  "name": "Piernas Completas",
+  "desc": "Depilación completa para una piel más suave y limpia.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2568389,
+    "label": "",
+    "price": "23,00 €",
+    "dur": 60
+   }
+  ]
+ },
+ {
+  "name": "Ingles(bikini - solo laterales)",
+  "desc": "Depilación de la zona del bikini.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2308910,
+    "label": "",
+    "price": "12,00 €",
+    "dur": 20
+   }
+  ]
+ },
+ {
+  "name": "Ingles Completo (todo)",
+  "desc": "Depilación íntima completa con acabado suave y duradero.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2308911,
+    "label": "",
+    "price": "35,00 €",
+    "dur": 60
+   }
+  ]
+ },
+ {
+  "name": "Retirada semipermanente",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2585712,
+    "label": "",
+    "price": "5,00 €",
+    "dur": 15
+   },
+   {
+    "id": 2839232,
+    "label": "Acrílicas retirada",
+    "price": "10,00 €",
+    "dur": 30
+   }
+  ]
+ },
+ {
+  "name": "Soft Gel",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2721741,
+    "label": "",
+    "price": "28,00 €",
+    "dur": 120
+   }
+  ]
+ },
+ {
+  "name": "Mantenimiento de soft gel",
+  "desc": "Mantenimiento de Soft Gel\n\nEl mantenimiento está sujeto a una valoración previa de las uñas. Al llegar al estudio, evaluaré el estado de las uñas y del producto para determinar si es posible realizar el mantenimiento o si es necesario retirar el producto anterior y realizar una nueva aplicación de Soft Gel.\n\nEl precio y el servicio se confirmarán según la valoración.",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2781457,
+    "label": "",
+    "price": "20,00 €",
+    "dur": 90
+   }
+  ]
+ },
+ {
+  "name": "Manicura completa",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2809673,
+    "label": "Sin pintar",
+    "price": "10,00 €",
+    "dur": 20
+   },
+   {
+    "id": 2839226,
+    "label": "Pintar normal",
+    "price": "15,00 €",
+    "dur": 30
+   },
+   {
+    "id": 2839227,
+    "label": "Semipermanente",
+    "price": "18,00 €",
+    "dur": 60
+   },
+   {
+    "id": 2839231,
+    "label": "Refuerzo con Rubber/Builder Gel",
+    "price": "23,00 €",
+    "dur": 75
+   }
+  ]
+ },
+ {
+  "name": "Pedicura",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2809684,
+    "label": "Sin pintar",
+    "price": "12,00 €",
+    "dur": 30
+   },
+   {
+    "id": 2839290,
+    "label": "Spa de pies",
+    "price": "15,00 €",
+    "dur": 30
+   },
+   {
+    "id": 2839235,
+    "label": "Pintado normal",
+    "price": "15,00 €",
+    "dur": 35
+   },
+   {
+    "id": 2839236,
+    "label": "Pintado semipermanente",
+    "price": "20,00 €",
+    "dur": 60
+   }
+  ]
+ },
+ {
+  "name": "Lavar",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2839271,
+    "label": "Pelo corto",
+    "price": "14,00 €",
+    "dur": 40
+   },
+   {
+    "id": 2839272,
+    "label": "Pelo medio",
+    "price": "16,00 €",
+    "dur": 40
+   },
+   {
+    "id": 2839273,
+    "label": "Pelo largo",
+    "price": "18,00 €",
+    "dur": 50
+   }
+  ]
+ },
+ {
+  "name": "Corte",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2838629,
+    "label": "En seco",
+    "price": "15,00 €",
+    "dur": 30
+   },
+   {
+    "id": 2839263,
+    "label": "Lavar y cortar",
+    "price": "20,00 €",
+    "dur": 40
+   },
+   {
+    "id": 2839264,
+    "label": "Lavar cortar peinar",
+    "price": "30,00 €",
+    "dur": 60
+   }
+  ]
+ },
+ {
+  "name": "Hidratación con ozono",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2838637,
+    "label": "Sin peinar",
+    "price": "20,00 €",
+    "dur": 30
+   },
+   {
+    "id": 2839248,
+    "label": "+ peinado",
+    "price": "30,00 €",
+    "dur": 60
+   }
+  ]
+ },
+ {
+  "name": "Tinte de raíces convencional + lavado",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2838653,
+    "label": "",
+    "price": "25,00 €",
+    "dur": 45
+   }
+  ]
+ },
+ {
+  "name": "Tinte de raíces sin amoniaco + lavado",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2838655,
+    "label": "",
+    "price": "30,00 €",
+    "dur": 45
+   }
+  ]
+ },
+ {
+  "name": "Alisado Brasileño",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2838645,
+    "label": "Pelo corto",
+    "price": "60,00 €",
+    "dur": 180
+   },
+   {
+    "id": 2839255,
+    "label": "Pelo medio",
+    "price": "70,00 €",
+    "dur": 180
+   },
+   {
+    "id": 2839256,
+    "label": "Pelo largo",
+    "price": "80,00 €",
+    "dur": 210
+   }
+  ]
+ },
+ {
+  "name": "Alisado orgánico",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2838639,
+    "label": "Pelo corto",
+    "price": "60,00 €",
+    "dur": 180
+   },
+   {
+    "id": 2839259,
+    "label": "Pelo largo",
+    "price": "90,00 €",
+    "dur": 180
+   },
+   {
+    "id": 2839258,
+    "label": "Pelo medio",
+    "price": "75,00 €",
+    "dur": 180
+   }
+  ]
+ },
+ {
+  "name": "Mechas precio mínimo (consultar tamaño del pelo)",
+  "desc": "",
+  "photos": [],
+  "variants": [
+   {
+    "id": 2838656,
+    "label": "",
+    "price": "60,00 €",
+    "dur": 180
+   }
+  ]
+ }
+]
