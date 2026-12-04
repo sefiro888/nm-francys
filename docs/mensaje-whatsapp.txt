@@ -34,7 +34,7 @@ Español, gallego y portugués de Brasil 🇪🇸 🇧🇷, con un botón para c
 Mapa, dirección (Calle San Luis 44, A Coruña), horario, teléfonos y preguntas frecuentes.
 
 🎨 *Y ahora lo importante: ¡elige tu portada!*
-La portada es lo primero que ve la gente, así que te dejo *3 opciones* para que escojas la que más te guste. Abajo, en la pantalla de inicio, verás un selector «Elige 3 · 2 · 7» para ir cambiando:
+La portada es lo primero que ve la gente, así que te dejo *3 opciones* para que escojas la que más te guste. Al bajar un poco por la pantalla de inicio te aparece un pequeño selector «Elige portada: Fotos · Arcos · Vídeo» para ir cambiando:
 
 *3️⃣ Fotos en movimiento* (la que sale al abrir): panel oscuro y elegante con tu texto y columnas de fotos de tus trabajos que suben y bajan.
 👉 https://sefiro888.github.io/nm-francys/
