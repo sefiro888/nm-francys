@@ -214,3 +214,10 @@
 @media (max-width:860px){.lang-menu{position:fixed;right:12px;left:auto;top:calc(var(--hh) + 34px)}}
 @media (max-width:480px){.hdr .brand small{display:none}.hdr-cta{gap:8px}}
 section[class*="sec"]{position:relative;overflow-x:clip}
+
+/* =================== MENOS CRISTAL ESMERILADO (tirones al hacer scroll) =================== */
+/* la cabecera es fija y se repinta en cada fotograma del scroll: fondo casi opaco en vez de desenfoque */
+.hdr{background:rgba(251,247,243,.97)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.hero-pill,.badge,.chip-float,.ph .crumbs,.ph .facts div{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.hero-pill{background:rgba(255,255,255,.9)}.badge,.chip-float{background:rgba(255,255,255,.92)}
+.ph .crumbs,.ph .facts div{background:rgba(255,255,255,.85)}

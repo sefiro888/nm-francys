@@ -11,6 +11,7 @@ E = html.escape
 # ------------------------------------------------------------------ datos del negocio
 # Dirección pública de la web (GitHub Pages). Las vistas previas de WhatsApp necesitan URLs absolutas.
 SITE = 'https://sefiro888.github.io/nm-francys/'
+ASSET_V = '7'  # súbelo al cambiar CSS/JS para que los navegadores los recarguen
 OG_V = 2  # súbelo al cambiar og.jpg para que WhatsApp no use la imagen vieja en caché
 
 N = {
@@ -429,6 +430,7 @@ BR_FLAG = ('<svg class="flag-br" viewBox="0 0 28 20" width="20" height="14" aria
 
 def write(name, content):
     content = decorar(name, content.replace('🇧🇷', BR_FLAG))
+    content = re.sub(r'''(assets/(?:css|js)/[\w.-]+\.(?:css|js))(["'])''', lambda m: m.group(1) + '?v=' + ASSET_V + m.group(2), content)  # evita que el navegador use CSS/JS viejos
     PAGES[name] = content
     open(name, 'w', encoding='utf-8').write(content)
 
@@ -538,7 +540,7 @@ def hero_opcion(n):
     if n == 2:   # centrado con arcos de fotos que llevan a cada especialidad
         arcos = [('rubio-largo', 'Alisados', 'alisados.html'), ('mechas-castano', 'Color y mechas', 'color.html'), ('unas-rosa', 'Uñas', 'unas.html'),
                  ('lifting-2', 'Cejas y pestañas', 'cejas-y-pestanas.html'), ('cabina-masaje', 'Masajes', 'masajes.html')]
-        ar = ''.join('<a class="arch" href="%s"><img src="assets/img/%s.webp" alt="" loading="%s"><span>%s</span></a>' % (u, f, 'eager' if i < 3 else 'lazy', t) for i, (f, t, u) in enumerate(arcos))
+        ar = ''.join('<a class="arch" href="%s"><img src="assets/img/h/%s.webp" alt="" loading="%s" decoding="async"><span>%s</span></a>' % (u, f, 'eager' if i < 3 else 'lazy', t) for i, (f, t, u) in enumerate(arcos))
         return f"""<section class="hx hx2"><img class="hx2-mono" src="assets/img/mono-oro.png" alt="" aria-hidden="true">
 <div class="wrap hx2-top"><span class="eyebrow c">Peluquería unisex y estética · A Coruña</span><h1>{h1}</h1><p class="lead">{lead}</p>
 <div class="btns">{bk_btn('', cls='btn btn--gold btn--lg', txt='Reservar cita online')}<a class="btn btn--ghost btn--lg" href="servicios.html">Ver precios</a></div></div>
@@ -554,7 +556,7 @@ def hero_opcion(n):
     c1 = ['rubio-platino', 'unas-nude', 'cobrizo-liso', 'lifting-2']
     c2 = ['unas-rojas', 'rubio-ondas', 'combo-mirada', 'corte-morena-ondas']
     c3 = ['mechas-castano', 'unas-rosa', 'rubio-largo', 'cejas-laminado-2']
-    col = lambda lst, cls: f'<div class="hx3-col {cls}"><div class="hx3-trk">' + ''.join(f'<img src="assets/img/{f}.webp" alt="" loading="lazy">' for f in lst * 2) + '</div></div>'
+    col = lambda lst, cls: f'<div class="hx3-col {cls}"><div class="hx3-trk">' + ''.join(f'<img src="assets/img/h/{f}.webp" alt="" loading="lazy" decoding="async">' for f in lst * 2) + '</div></div>'
     return f'''<section class="hx hx3"><div class="hx3-l"><div class="hx3-txt">
 <span class="eyebrow">De Brasil 🇧🇷 a Los Mallos</span><h1>{h1}</h1><p class="lead">{lead}</p>
 <div class="btns">{bk_btn('', cls='btn btn--gold btn--lg', txt='Reservar cita online')}<a class="btn btn--ghost-l btn--lg" href="servicios.html">Ver precios</a></div>
@@ -564,7 +566,9 @@ def hero_opcion(n):
 
 def barra_opciones(n):
     it = ''.join(f'<a href="{h}"{" class=on" if k == n else ""}>{t}</a>' for k, h, t in [(3, 'index.html', '<i>Portada </i>3'), (2, 'header-2.html', '<i>Portada </i>2'), (7, 'header-7.html', '<i>Portada </i>7<i> · vídeo</i>')])
-    return f'<nav class="opt-bar" aria-label="Opciones de portada"><span>Elige</span>{it}</nav>'
+    return f'<nav class="opt-bar" aria-label="Opciones de portada"><span>Portada</span>{it}</nav>' + (
+        '<script>(function(){var b=document.querySelector(".opt-bar");if(!b)return;var t=false;function f(){t=false;b.classList.toggle("show",window.scrollY>380)}'
+        'window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(f)}},{passive:true});f()})()</script>')
 
 # ---------- INICIO
 def index():
