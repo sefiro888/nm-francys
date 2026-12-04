@@ -11,7 +11,7 @@ E = html.escape
 # ------------------------------------------------------------------ datos del negocio
 # Dirección pública de la web (GitHub Pages). Las vistas previas de WhatsApp necesitan URLs absolutas.
 SITE = 'https://sefiro888.github.io/nm-francys/'
-ASSET_V = '11'  # súbelo al cambiar CSS/JS para que los navegadores los recarguen
+ASSET_V = '12'  # súbelo al cambiar CSS/JS para que los navegadores los recarguen
 OG_V = 2  # súbelo al cambiar og.jpg para que WhatsApp no use la imagen vieja en caché
 
 N = {
@@ -567,7 +567,7 @@ def hero_opcion(n):
 def barra_opciones(n):
     it = ''.join(f'<a href="{h}"{" class=on" if k == n else ""}>{t}</a>' for k, h, t in [(3, 'index.html', 'Fotos'), (2, 'header-2.html', 'Arcos'), (7, 'header-7.html', 'Vídeo')])
     return f'<nav class="opt-bar" aria-label="Opciones de portada"><span>Elige portada:</span>{it}</nav>' + (
-        '<script>(function(){var b=document.querySelector(".opt-bar");if(!b)return;var t=false;function f(){t=false;b.classList.toggle("show",window.scrollY>380)}'
+        '<script>(function(){var b=document.querySelector(".opt-bar");if(!b)return;var t=false;function f(){t=false;b.classList.toggle("up",window.scrollY>380)}'
         'window.addEventListener("scroll",function(){if(!t){t=true;requestAnimationFrame(f)}},{passive:true});f()})()</script>')
 
 # ---------- INICIO
